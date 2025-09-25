@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  weather-app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - WEATHER_API_KEY=your_api_key_here
